@@ -1,0 +1,23 @@
+# .NET Core
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Environment
+.env
+appsettings.Development.json
+
+# Runtime generated files
+sessao.md
+resposta.txt
+*.bat
+
+# OS Generated
+.DS_Store
+Thumbs.db
